@@ -1,0 +1,150 @@
+/* ==========================================================================
+   ExpertApps motion layer (both languages, every page)
+   Loaded after styles.css. Motion only: no colour, type, spacing or layout
+   changes to the approved design. Timing / easing tokens live here and are
+   mirrored in motion.js (MOTION.*).
+   - motion-pending: set by the inline <head> script before first paint (only when
+     reduced motion is off). It pre-hides the above-the-fold hero pieces that
+     motion.js animates in, so they never flash. motion.js removes it; a 2.5s
+     timer in the head script removes it anyway if scripts fail.
+   ========================================================================== */
+:root {
+  --motion-fast: 220ms;
+  --motion-standard: 350ms;
+  --motion-reveal: 700ms;
+  --motion-ease: cubic-bezier(.22, 1, .36, 1);       /* expo-like out */
+  --motion-ease-inout: cubic-bezier(.65, 0, .35, 1);
+}
+
+/* ---------- Lenis smooth scrolling (from lenis.css) ---------- */
+html.lenis, html.lenis body { height: auto; }
+html.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: clip; }
+.lenis [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-smooth iframe { pointer-events: none; }
+
+/* ---------- Page transitions: cross-document View Transitions (progressive enhancement) ---------- */
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: vt-leave 260ms var(--motion-ease) both; }
+::view-transition-new(root) { animation: vt-enter 440ms var(--motion-ease) 60ms both; }
+@keyframes vt-leave { to { opacity: 0; transform: translateY(-12px); } }
+@keyframes vt-enter { from { opacity: 0; transform: translateY(20px); } }
+/* the header stays put between pages; project images morph into the product hero (names set by motion.js) */
+.site-header { view-transition-name: site-header; }
+::view-transition-group(site-header) { animation-duration: 0s; }
+::view-transition-group(*) { animation-timing-function: var(--motion-ease); }
+::view-transition-group(.vt-product) { animation-duration: 480ms; }
+.pd-hero__media { view-transition-name: var(--vt-name, none); }
+
+/* ---------- Pre-hidden hero pieces (removed by motion.js once it takes over) ---------- */
+.motion-pending :is(
+  .site-header,
+  .hero__content > *, .hero__field,
+  .pd-hero__text > *, .pd-hero__media,
+  .about-hero__text > *, .about-hero__actions, .about-hero__image,
+  .svc-hero__text > *, .svc-hero__media,
+  .pj-hero__content > *, .pj-partners,
+  .ct-touch__head > *,
+  .nf__content > *
+) { opacity: 0; }
+
+/* ---------- Heading line mask (motion.js splits headings into lines, never into letters) ---------- */
+.m-split { display: grid; } /* grid items' margins never collapse, so a split heading is exactly as tall as the plain one: no layout shift */
+.m-line { display: block; overflow: clip; padding-block: .14em; margin-block: -.14em; } /* room for Arabic marks and descenders */
+.m-line__in { display: block; will-change: transform; }
+
+/* ---------- Header + navigation ---------- */
+.site-header { transition: background-color var(--motion-standard) var(--motion-ease), box-shadow var(--motion-standard) var(--motion-ease); }
+.nav-link { position: relative; transition: color var(--motion-fast) var(--motion-ease); }
+.nav-link__chevron { transition: transform var(--motion-standard) var(--motion-ease); }
+.nav-dropdown__menu {
+  transform: translateY(-8px);
+  transition: opacity 240ms var(--motion-ease), transform 240ms var(--motion-ease), visibility 0s 240ms;
+}
+.nav-dropdown.is-open .nav-dropdown__menu { transition: opacity 240ms var(--motion-ease), transform 240ms var(--motion-ease); }
+.nav-dropdown__menu a { transition: color var(--motion-fast) var(--motion-ease), transform var(--motion-fast) var(--motion-ease); }
+@media (min-width: 1024px) and (hover: hover) {
+  /* underline grows from the reading-start side */
+  .site-nav__list > li > .nav-link:not(.nav-link--dropdown)::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 1.5px; border-radius: 1px;
+    background: currentColor; transform: scaleX(0); transform-origin: left center;
+    transition: transform var(--motion-standard) var(--motion-ease);
+  }
+  [dir="rtl"] .site-nav__list > li > .nav-link:not(.nav-link--dropdown)::after { transform-origin: right center; }
+  .site-nav__list > li > .nav-link:not(.nav-link--dropdown):hover::after { transform: scaleX(1); }
+  .nav-dropdown__menu a:hover { transform: translateX(3px); }
+  [dir="rtl"] .nav-dropdown__menu a:hover { transform: translateX(-3px); }
+}
+@media (max-width: 1023px) {
+  .site-nav { transition: opacity 300ms var(--motion-ease), transform 300ms var(--motion-ease), visibility 0s 300ms; }
+  .site-nav.is-open { transition: opacity 300ms var(--motion-ease), transform 300ms var(--motion-ease); }
+  /* menu rows settle in one after another */
+  .site-nav__list > li, .site-nav__actions--mobile { opacity: 0; transform: translateY(-6px); transition: opacity 250ms var(--motion-ease), transform 250ms var(--motion-ease); }
+  .site-nav.is-open .site-nav__list > li, .site-nav.is-open .site-nav__actions--mobile { opacity: 1; transform: none; }
+  .site-nav.is-open .site-nav__list > li:nth-child(2) { transition-delay: 30ms; }
+  .site-nav.is-open .site-nav__list > li:nth-child(3) { transition-delay: 60ms; }
+  .site-nav.is-open .site-nav__list > li:nth-child(4) { transition-delay: 90ms; }
+  .site-nav.is-open .site-nav__list > li:nth-child(5) { transition-delay: 120ms; }
+  .site-nav.is-open .site-nav__list > li:nth-child(6) { transition-delay: 150ms; }
+  .site-nav.is-open .site-nav__actions--mobile { transition-delay: 180ms; }
+  .menu-toggle__bar { transition: transform var(--motion-standard) var(--motion-ease), opacity var(--motion-fast) var(--motion-ease); }
+}
+
+/* ---------- Buttons, arrows, icon buttons, links, social icons (hover devices only) ---------- */
+.btn { transition: background-color var(--motion-fast) var(--motion-ease), border-color var(--motion-fast) var(--motion-ease), color var(--motion-fast) var(--motion-ease), transform var(--motion-fast) var(--motion-ease), box-shadow var(--motion-fast) var(--motion-ease); }
+.btn__icon { transition: transform 280ms var(--motion-ease); }
+.ring-arrow, .carousel-btn, .lightbox__btn, .lang-toggle { transition: transform var(--motion-fast) var(--motion-ease), background-color var(--motion-fast) var(--motion-ease), border-color var(--motion-fast) var(--motion-ease), color var(--motion-fast) var(--motion-ease), opacity var(--motion-fast); }
+.socials a { transition: transform var(--motion-fast) var(--motion-ease), opacity var(--motion-fast) var(--motion-ease); }
+.footer-col a { background: linear-gradient(currentColor, currentColor) no-repeat left 100% / 0 1px; transition: color var(--motion-fast) var(--motion-ease), background-size var(--motion-standard) var(--motion-ease); }
+[dir="rtl"] .footer-col a { background-position: right 100%; }
+@media (hover: hover) and (pointer: fine) {
+  :is(.btn--primary, .btn--light, .btn--brand-sm):hover { transform: translateY(-2px); }
+  .btn:hover .btn__icon { transform: translateX(4px); }
+  [dir="rtl"] .btn:hover .btn__icon { transform: scaleX(-1) translateX(4px); }
+  [dir="rtl"] .nf__btn:hover .btn__icon { transform: translateX(4px); }
+  .ring-arrow:hover, .carousel-btn:not(:disabled):hover, .lightbox__btn:hover, .lang-toggle:hover { transform: scale(1.05); }
+  .socials a:hover { transform: translateY(-2px); opacity: .8; }
+  /* footer links: animated underline instead of the instant one */
+  .footer-col a:hover { text-decoration: none; background-size: 100% 1px; }
+  /* cards */
+  .service-card { transition: transform var(--motion-standard) var(--motion-ease), box-shadow var(--motion-standard) var(--motion-ease), border-color var(--motion-fast), opacity var(--motion-standard) var(--motion-ease); }
+  .service-card:not(.is-dimmed):hover { transform: translateY(-5px); box-shadow: 0 10px 24px #1e22290f; }
+  .proj-card__media img { transition: transform 500ms var(--motion-ease); }
+  .proj-card:has(.proj-card__more):hover .proj-card__media img { transform: scale(1.04); }
+  .more-card__media img { transition: transform 500ms var(--motion-ease); }
+  .more-card__link:hover .more-card__media img { transform: scale(1.04); }
+  .project-card__img { transition: transform 600ms var(--motion-ease); }
+  .project-card__arrow { transition: transform 400ms var(--motion-ease); }
+  .proj-card__more img, .pd-hero__btn img { transition: transform 280ms var(--motion-ease); }
+  .proj-card__more:hover img, .pd-hero__btn:hover img { transform: translate(3px, -3px); }
+  [dir="rtl"] :is(.proj-card__more, .pd-hero__btn):hover img { transform: scaleX(-1) translate(3px, -3px); }
+}
+/* the lifted card is not clipped by the scroller (same layout: padding offset by negative margin) */
+.services__viewport { padding-block: 8px; margin-top: calc(var(--spacing-2xl) - 8px); margin-bottom: -8px; }
+@media (max-width: 767px) { .services__viewport { margin-top: calc(var(--spacing-l) - 8px); } }
+
+/* ---------- Forms ---------- */
+.field__box { transition: border-color var(--motion-fast) var(--motion-ease), box-shadow var(--motion-fast) var(--motion-ease), background-color var(--motion-fast); }
+.field__error:not([hidden]) { animation: m-field-error 260ms var(--motion-ease) both; }
+@keyframes m-field-error { from { opacity: 0; transform: translateY(-4px); } }
+
+/* ---------- About: Mission / Vision / Values active state ---------- */
+.mvv__title, .mvv__text { transition: color 600ms var(--motion-ease); }
+.mvv__dot img { transition: opacity 450ms var(--motion-ease), transform 600ms var(--motion-ease); }
+.mvv__dot::before { transition: opacity 450ms var(--motion-ease); }
+
+/* ---------- Industries: motion.js / main.js drive the arc; CSS transitions only as a fallback ---------- */
+.industries.is-arc-js .industry { transition: none; } /* positions are driven frame by frame along the arc */
+.industry__layer { transition: opacity 500ms var(--motion-ease); }
+.industry__label { transition: color 400ms var(--motion-ease), font-size 400ms var(--motion-ease); }
+
+/* ---------- Client logos: speed is eased by motion.js on hover instead of a hard pause ---------- */
+.motion-on .clients__viewport:hover .clients__track { animation-play-state: running; }
+
+/* ---------- Reduced motion: no smooth scrolling, transitions or decorative movement ---------- */
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  .motion-pending :is(.site-header, .hero__content > *, .hero__field, .pd-hero__text > *, .pd-hero__media, .about-hero__text > *, .about-hero__actions, .about-hero__image, .svc-hero__text > *, .svc-hero__media, .pj-hero__content > *, .pj-partners, .ct-touch__head > *, .nf__content > *) { opacity: 1; }
+  .site-nav__list > li, .site-nav__actions--mobile { opacity: 1; transform: none; }
+  .field__error:not([hidden]) { animation: none; }
+}

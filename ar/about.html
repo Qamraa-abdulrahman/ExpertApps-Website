@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>من نحن | إكسبرت آب</title>
+  <meta name="description" content="إكسبرت آب شركة تقنية تصمم وتقدم منتجات ومنصات رقمية وحلولًا للمؤسسات.">
+  <link rel="icon" href="../assets/hero/brand-symbol.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;family=DM+Sans:opsz,wght@9..40,500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Inter:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../motion.css">
+  <script>(function(d){d.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('motion-pending');setTimeout(function(){d.classList.remove('motion-pending')},2500)}})(document.documentElement)</script>
+</head>
+<body class="page-about alt-sections">
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+
+  <!-- ============================== Header (Figma: Top Navbar / Light) ============================== -->
+  <header class="site-header site-header--light" data-header>
+    <a class="site-header__logo" href="index.html" aria-label="الصفحة الرئيسية لـ إكسبرت آب">
+      <img src="../assets/icons/logo-header-dark.png" alt="إكسبرت آب" width="149" height="44">
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="القائمة الرئيسية" data-nav>
+      <ul class="site-nav__list">
+        <li><a class="nav-link" href="index.html">الرئيسية</a></li>
+        <li><a class="nav-link is-active" href="about.html" aria-current="page">من نحن</a></li>
+        <li class="nav-dropdown" data-dropdown>
+          <button class="nav-link nav-link--dropdown" type="button" aria-expanded="false" aria-controls="products-menu" data-dropdown-toggle>
+            منتجاتنا
+            <img class="nav-link__chevron" src="../assets/icons/chevron-down-dark.svg" alt="" width="15" height="15">
+          </button>
+          <ul class="nav-dropdown__menu" id="products-menu" data-dropdown-menu>
+            <li><a href="bontech.html">بون تك</a></li>
+            <li><a href="histoapp.html">هيستو آب</a></li>
+            <li><a href="ebssar.html">إبصار</a></li>
+            <li><a href="oncomeet.html">أونكو ميت</a></li>
+            <li><a href="auctionex.html">أوكشن إكس</a></li>
+            <li><a href="voxera.html">فوكسيرا</a></li>
+          </ul>
+        </li>
+        <li><a class="nav-link" href="services.html">الخدمات</a></li>
+        <li><a class="nav-link" href="projects.html">المشاريع</a></li>
+        <li><a class="nav-link" href="contact.html">التواصل</a></li>
+      </ul>
+      <div class="site-nav__actions site-nav__actions--mobile">
+        <a class="lang-toggle" href="../about.html" lang="en" hreflang="en" aria-label="English">EN</a>
+        <a class="btn btn--primary" href="contact.html">تواصل معنا <img class="btn__icon" src="../assets/icons/arrow-right.svg" alt="" width="10" height="10"></a>
+      </div>
+    </nav>
+
+    <div class="site-header__actions">
+      <a class="lang-toggle" href="../about.html" lang="en" hreflang="en" aria-label="English">EN</a>
+      <a class="btn btn--primary" href="contact.html">تواصل معنا <img class="btn__icon" src="../assets/icons/arrow-right.svg" alt="" width="10" height="10"></a>
+    </div>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="فتح القائمة" data-menu-toggle>
+      <span class="menu-toggle__bar"></span>
+      <span class="menu-toggle__bar"></span>
+      <span class="menu-toggle__bar"></span>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- ============================== Hero ============================== -->
+    <section class="about-hero" aria-labelledby="about-hero-title">
+      <div class="about-hero__content">
+        <div class="about-hero__text">
+          <h1 class="about-hero__title" id="about-hero-title">نبني التقنية حول تحديات أعمال حقيقية</h1>
+          <div class="about-hero__lead">
+            <p>إكسبرت آب شركة تقنية تصمم وتقدم منتجات ومنصات رقمية وحلولًا للمؤسسات.</p>
+            <p>نجمع بين الاستراتيجية وتجربة المستخدم وهندسة البرمجيات والذكاء الاصطناعي والتكامل والجودة لنساعد المؤسسات على تحويل الإجراءات المعقدة إلى تجارب رقمية بسيطة وقابلة للتوسع.</p>
+          </div>
+        </div>
+        <div class="about-hero__actions">
+          <a class="btn btn--primary" href="projects.html">استكشف أعمالنا</a>
+          <a class="btn btn--secondary" href="contact.html">تواصل معنا</a>
+        </div>
+      </div>
+      <img class="about-hero__image" src="../assets/about/office.jpg" alt="مكتب إكسبرت آب" width="1440" height="391">
+    </section>
+
+    <!-- ============================== Mission / Vision / Values ============================== -->
+    <section class="section mvv" aria-label="رسالتنا ورؤيتنا وقيمنا" data-mvv>
+      <div class="mvv__stage">
+        <img class="mvv__path" src="../assets/about/path.svg" alt="" width="1130" height="497" aria-hidden="true">
+        <ol class="mvv__list">
+          <li class="mvv__item mvv__item--mission is-active" data-mvv-item>
+            <span class="mvv__dot" aria-hidden="true"><img src="../assets/about/node-active.svg" alt="" width="35" height="35"></span>
+            <h2 class="mvv__title"><button type="button" class="mvv__trigger" data-mvv-trigger>رسالتنا</button></h2>
+            <p class="mvv__text">نحن شركة تقنية تركز على ابتكار حلول رقمية تساعد المؤسسات على العمل بذكاء أكبر والنمو وصناعة أثر حقيقي.</p>
+          </li>
+          <li class="mvv__item mvv__item--vision" data-mvv-item>
+            <span class="mvv__dot" aria-hidden="true"><img src="../assets/about/node-active.svg" alt="" width="35" height="35"></span>
+            <h2 class="mvv__title"><button type="button" class="mvv__trigger" data-mvv-trigger>رؤيتنا</button></h2>
+            <p class="mvv__text">أن نقود تطوير حلول تقنية مبتكرة تمكّن من إدارة أذكى وأكثر احترافية.</p>
+          </li>
+          <li class="mvv__item mvv__item--values" data-mvv-item>
+            <span class="mvv__dot" aria-hidden="true"><img src="../assets/about/node-active.svg" alt="" width="35" height="35"></span>
+            <h2 class="mvv__title"><button type="button" class="mvv__trigger" data-mvv-trigger>قيمنا</button></h2>
+            <p class="mvv__text">نسترشد بالابتكار والنزاهة والتميز ونجاح العملاء والتعاون والجودة والمرونة والثقة والمسؤولية والتعلم المستمر والاستدامة.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================== Chairman message ============================== -->
+    <section class="section chairman" aria-labelledby="chairman-name">
+      <figure class="chairman__card">
+        <div class="chairman__head">
+          <span class="chairman__symbol" aria-hidden="true"><img src="../assets/hero/brand-symbol.svg" alt="" width="20" height="20"></span>
+          <div>
+            <h2 class="chairman__name" id="chairman-name">أحمد المهلكي</h2>
+            <p class="chairman__role">رئيس مجلس الإدارة في إكسبرت آب</p>
+          </div>
+        </div>
+        <blockquote class="chairman__message">
+          <p>نلتزم بتمكين المؤسسات من خلال هندسة البرمجيات والذكاء الاصطناعي، لنصنع نموًا مستدامًا ومستقبلًا أذكى وأكثر ترابطًا.</p>
+        </blockquote>
+        <figcaption class="chairman__sign">
+          <img class="chairman__signature" src="../assets/about/signature.png" alt="توقيع أحمد المهلكي" width="660" height="270" loading="lazy">
+          <span class="chairman__caption">أحمد المهلكي<br>رئيس مجلس الإدارة</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ============================== Why ExpertApps ============================== -->
+    <section class="section why" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow">من نحن</p>
+          <h2 class="section-title" id="why-title">لماذا إكسبرت آب</h2>
+          <p class="why__lead">إليك أهم 5 أسباب لاختيار إكسبرت آب شريكًا مميزًا لأعمالك</p>
+        </header>
+        <ol class="why__grid">
+          <li class="reason"><span class="reason__num" aria-hidden="true">01</span><div class="reason__body"><h3 class="reason__title">الكفاءة والابتكار والثقة والتميز</h3><p class="reason__text">نجمع بين الخبرة العميقة والابتكار لنقدم قيمة تدوم.</p></div></li>
+          <li class="reason"><span class="reason__num" aria-hidden="true">02</span><div class="reason__body"><h3 class="reason__title">عملاؤنا أولًا</h3><p class="reason__text">أهدافك ورضاك على رأس أولوياتنا.</p></div></li>
+          <li class="reason"><span class="reason__num" aria-hidden="true">03</span><div class="reason__body"><h3 class="reason__title">خبرة مثبتة</h3><p class="reason__text">لدينا خبرة واسعة في إدارة مختلف أنواع المشاريع في قطاعات متعددة.</p></div></li>
+          <li class="reason"><span class="reason__num" aria-hidden="true">04</span><div class="reason__body"><h3 class="reason__title">خبراء متعددو المهارات</h3><p class="reason__text">يتمتع خبراؤنا بمهارات متعددة ويهتمون بأدق التفاصيل.</p></div></li>
+          <li class="reason"><span class="reason__num" aria-hidden="true">05</span><div class="reason__body"><h3 class="reason__title">عقلية استباقية</h3><p class="reason__text">يبادر خبراؤنا ويؤدون عملهم بشغف.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================== Clients marquee ============================== -->
+    <section class="section clients" aria-labelledby="clients-title">
+      <h2 class="clients__title" id="clients-title">موثوقون لدى رواد القطاعات حول العالم</h2>
+      <div class="clients__viewport">
+        <ul class="clients__track" data-marquee>
+          <li class="logo logo--crop" style="--w:103px;--h:74px;--ih:138.16%;--it:-19.08%"><img src="../assets/clients/iaf.png" alt="المنتدى الدولي للاعتماد"></li>
+          <li class="logo" style="--w:103px;--h:77px"><img src="../assets/clients/amjad.png" alt="أمجاد وطن"></li>
+          <li class="logo" style="--w:152px;--h:51px"><img src="../assets/clients/tabseer.png" alt="تبصير"></li>
+          <li class="logo" style="--w:81px;--h:64px"><img src="../assets/clients/unido.png" alt="منظمة الأمم المتحدة للتنمية الصناعية"></li>
+          <li class="logo" style="--w:99px;--h:74px"><img src="../assets/clients/osa.png" alt="سدايا"></li>
+          <li class="logo" style="--w:94px;--h:88px"><img src="../assets/clients/client-4.png" alt="وزارة الصحة"></li>
+          <li class="logo" style="--w:99px;--h:74px"><img src="../assets/clients/alharamain.png" alt="الحرمين"></li>
+          <li class="logo logo--crop" style="--w:103px;--h:79px;--ih:130.38%;--it:-15.19%"><img src="../assets/clients/aci.png" alt="جلوبال إيه سي آي"></li>
+          <li class="logo logo--crop" style="--w:103px;--h:91px;--ih:113.19%;--it:-6.59%"><img src="../assets/clients/gcc.png" alt="مركز التعاون الخليجي للاعتماد"></li>
+          <li class="logo" style="--w:116px;--h:42px"><img src="../assets/clients/logo-img.png" alt="شعار أحد العملاء"></li>
+          <li class="logo" style="--w:150px;--h:36px"><img src="../assets/clients/image-123.png" alt="شعار أحد العملاء"></li>
+          <li class="logo" style="--w:160px;--h:31px"><img src="../assets/clients/oncomeet.png" alt="أونكو ميت"></li>
+          <li class="logo" style="--w:150px;--h:33px"><img src="../assets/clients/ebssar.png" alt="إبصار"></li>
+          <li class="logo" style="--w:105px;--h:42px"><img src="../assets/clients/image-1.png" alt="شعار أحد العملاء"></li>
+          <li class="logo" style="--w:103px;--h:77px"><img src="../assets/clients/eiacl.png" alt="إي آي إيه سي إل"></li>
+          <li class="logo" style="--w:77px;--h:66px"><img src="../assets/clients/image-141.png" alt="شعار أحد العملاء"></li>
+          <li class="logo" style="--w:120px;--h:57px"><img src="../assets/clients/image-142.png" alt="شعار أحد العملاء"></li>
+          <li class="logo" style="--w:130px;--h:87px"><img src="../assets/clients/image-146.png" alt="شعار أحد العملاء"></li>
+          <li class="logo" style="--w:100px;--h:100px"><img src="../assets/clients/image-147.png" alt="شعار أحد العملاء"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================== Final CTA ============================== -->
+    <section class="section cta-section" id="contact" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta">
+          <div class="cta__lines" aria-hidden="true">
+            <div class="cta__lines-box"><div class="cta__lines-inner"><img src="../assets/cta/lines.svg" alt=""></div></div>
+          </div>
+          <div class="cta__content">
+            <div class="cta__text">
+              <h2 class="cta__title" id="cta-title">لنصنع حلك الرقمي القادم</h2>
+              <p class="cta__lead">من هندسة البرمجيات والذكاء الاصطناعي إلى حلول المؤسسات، تساعدك إكسبرت آب على تحويل احتياجات أعمالك إلى تقنية موثوقة وقابلة للتوسع.</p>
+            </div>
+            <a class="btn btn--light" href="contact.html">تواصل معنا</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== Footer (shared component, Figma Footer / Dark) ============================== -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__main">
+        <div class="site-footer__brand">
+          <img class="site-footer__logo" src="../assets/footer/logo-footer-dark.webp" alt="إكسبرت آب" width="184" height="69" loading="lazy">
+          <p>نبني منظومات تقنية متقدمة، وبنى تحتية للذكاء الاصطناعي، ومنصات برمجية مخصصة وموثوقة للمملكة العربية السعودية.</p>
+          <ul class="socials">
+            <li><a href="https://sa.linkedin.com/company/expertappscom" target="_blank" rel="noopener noreferrer" aria-label="إكسبرت آب على لينكدإن (يفتح في علامة تبويب جديدة)"><img src="../assets/footer/social-dark-1.svg" alt="" width="28" height="28"></a></li>
+            <li><a href="https://x.com/expertappscom" target="_blank" rel="noopener noreferrer" aria-label="إكسبرت آب على منصة إكس (يفتح في علامة تبويب جديدة)"><img src="../assets/footer/social-dark-2.svg" alt="" width="28" height="28"></a></li>
+            <li><a href="https://www.facebook.com/ExpertAppscom/" target="_blank" rel="noopener noreferrer" aria-label="إكسبرت آب على فيسبوك (يفتح في علامة تبويب جديدة)"><img src="../assets/footer/social-dark-3.svg" alt="" width="28" height="28"></a></li>
+            <li><a href="https://www.instagram.com/expertapps" target="_blank" rel="noopener noreferrer" aria-label="إكسبرت آب على إنستغرام (يفتح في علامة تبويب جديدة)"><img src="../assets/footer/social-dark-4.svg" alt="" width="28" height="28"></a></li>
+          </ul>
+        </div>
+        <div class="site-footer__cols">
+          <nav class="footer-col" aria-label="الشركة">
+            <h2 class="footer-col__title">الشركة</h2>
+            <ul>
+              <li><a href="about.html" class="is-active" aria-current="page">من نحن</a></li>
+              <li><a href="services.html">الخدمات</a></li>
+              <li><a href="projects.html">المشاريع</a></li>
+              <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col" aria-label="منتجاتنا">
+            <h2 class="footer-col__title">منتجاتنا</h2>
+            <ul>
+              <li><a href="auctionex.html">أوكشن إكس</a></li>
+              <li><a href="bontech.html">بون تك</a></li>
+              <li><a href="ebssar.html">إبصار</a></li>
+              <li><a href="histoapp.html">هيستو آب</a></li>
+              <li><a href="oncomeet.html">أونكو ميت</a></li>
+              <li><a href="voxera.html">فوكسيرا</a></li>
+            </ul>
+          </nav>
+          <div class="footer-col footer-col--wide">
+            <h2 class="footer-col__title">المقر الرئيسي</h2>
+            <address>
+              <p>طريق الملك فهد، حي العليا، الرياض، المملكة العربية السعودية</p>
+              <p><a dir="ltr" href="mailto:info@expertapps.com.sa">info@expertapps.com.sa</a></p>
+              <p><a dir="ltr" href="tel:+966112307873">+966 11 230 7873</a></p>
+            </address>
+          </div>
+        </div>
+      </div>
+      <hr class="site-footer__line">
+      <p class="site-footer__copy">جميع الحقوق محفوظة © 2026 إكسبرت آب</p>
+    </div>
+  </footer>
+
+  <script src="../assets/vendor/gsap.min.js" defer></script>
+  <script src="../assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="../assets/vendor/lenis.min.js" defer></script>
+  <script src="../motion.js" defer></script>
+  <script src="../main.js" defer></script>
+</body>
+</html>

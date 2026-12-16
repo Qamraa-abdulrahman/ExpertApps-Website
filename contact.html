@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Get in Touch | ExpertApps</title>
+  <meta name="description" content="Contact ExpertApps with questions, feedback or support requests. We respond within 24 hours.">
+  <link rel="icon" href="assets/hero/brand-symbol.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=DM+Sans:opsz,wght@9..40,500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="motion.css">
+  <script>(function(d){d.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('motion-pending');setTimeout(function(){d.classList.remove('motion-pending')},2500)}})(document.documentElement)</script>
+</head>
+<body class="page-contact">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================== Header (Figma: Top Navbar / Light) ============================== -->
+  <header class="site-header site-header--light" data-header>
+    <a class="site-header__logo" href="index.html" aria-label="ExpertApps home">
+      <img src="assets/icons/logo-header-dark.png" alt="ExpertApps" width="149" height="44">
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Primary" data-nav>
+      <ul class="site-nav__list">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-dropdown" data-dropdown>
+          <button class="nav-link nav-link--dropdown" type="button" aria-expanded="false" aria-controls="products-menu" data-dropdown-toggle>
+            Our Product
+            <img class="nav-link__chevron" src="assets/icons/chevron-down-dark.svg" alt="" width="15" height="15">
+          </button>
+          <ul class="nav-dropdown__menu" id="products-menu" data-dropdown-menu>
+            <li><a href="bontech.html">BonTech</a></li>
+            <li><a href="histoapp.html">Histo App</a></li>
+            <li><a href="ebssar.html">Ebssar</a></li>
+            <li><a href="oncomeet.html">OncoMeet</a></li>
+            <li><a href="auctionex.html">AuctionEx</a></li>
+            <li><a href="voxera.html">Voxera</a></li>
+          </ul>
+        </li>
+        <li><a class="nav-link" href="services.html">Services</a></li>
+        <li><a class="nav-link" href="projects.html">Project</a></li>
+        <li><a class="nav-link is-active" aria-current="page" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="site-nav__actions site-nav__actions--mobile">
+        <a class="lang-toggle" href="ar/contact.html" lang="ar" hreflang="ar" aria-label="العربية">AR</a>
+        <a class="btn btn--primary" href="contact.html">Contact Us <img class="btn__icon" src="assets/icons/arrow-right.svg" alt="" width="10" height="10"></a>
+      </div>
+    </nav>
+
+    <div class="site-header__actions">
+      <a class="lang-toggle" href="ar/contact.html" lang="ar" hreflang="ar" aria-label="العربية">AR</a>
+        <a class="btn btn--primary" href="contact.html">Contact Us <img class="btn__icon" src="assets/icons/arrow-right.svg" alt="" width="10" height="10"></a>
+    </div>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu" data-menu-toggle>
+      <span class="menu-toggle__bar"></span>
+      <span class="menu-toggle__bar"></span>
+      <span class="menu-toggle__bar"></span>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- ============================== Get in Touch + form ============================== -->
+    <section class="section ct-touch" aria-labelledby="ct-title">
+      <header class="ct-touch__head">
+        <p class="eyebrow">Our Contact</p>
+        <h1 class="ct-h2" id="ct-title">Get in Touch</h1>
+        <p class="ct-touch__lead">Please feel free to contact us if you have questions, concerns and/or feedback or if you need any support.<br>We will respond within 24 hours.</p>
+      </header>
+
+      <form class="ct-form" action="#" method="post" novalidate data-contact-form data-rise>
+        <div class="ct-form__fields">
+          <div class="field" data-field>
+            <div class="field__label-row"><label class="field__label" for="ct-name">Name<span class="field__req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label></div>
+            <div class="field__wrap"><input class="field__box" id="ct-name" name="name" type="text" autocomplete="name" placeholder="Ahmed" required data-required="Please complete this required field." aria-describedby="ct-name-error"></div>
+            <p class="field__error" id="ct-name-error" hidden></p>
+          </div>
+          <div class="field" data-field>
+            <div class="field__label-row"><label class="field__label" for="ct-email">Email</label></div>
+            <div class="field__wrap"><input class="field__box" id="ct-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="Ahmed@gmail.com" data-email="Email must be formatted correctly." aria-describedby="ct-email-error"></div>
+            <p class="field__error" id="ct-email-error" hidden></p>
+          </div>
+          <div class="field field--select" data-field data-select>
+            <div class="field__label-row"><label class="field__label" for="ct-reason">Reason for Inquiry<span class="field__req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label></div>
+            <div class="field__wrap">
+              <select class="field__box field__native" id="ct-reason" name="reason" required data-required="Please complete this required field." aria-describedby="ct-reason-error">
+                <option value="">Select reason</option>
+                <option>General Inquiry</option>
+                <option>Feedback / Suggestions</option>
+                <option>Technical Support</option>
+                <option>Sales &amp; Pricing</option>
+                <option>Business Partnership</option>
+              </select>
+              <button class="field__box select__button" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="ct-reason-list" aria-labelledby="ct-reason-label ct-reason-value" hidden data-select-button>
+                <span class="visually-hidden" id="ct-reason-label">Reason for Inquiry (required)</span>
+                <span class="select__value is-placeholder" id="ct-reason-value" data-select-value>Select reason</span>
+                <img class="select__chevron" src="assets/contact/chevron-down.svg" alt="" width="22" height="22">
+              </button>
+              <ul class="select__list" id="ct-reason-list" role="listbox" aria-label="Reason for Inquiry" tabindex="-1" hidden data-select-list>
+                <li class="select__option" role="option" id="ct-reason-opt-0" aria-selected="false" data-value="General Inquiry">General Inquiry</li>
+                <li class="select__option" role="option" id="ct-reason-opt-1" aria-selected="false" data-value="Feedback / Suggestions">Feedback / Suggestions</li>
+                <li class="select__option" role="option" id="ct-reason-opt-2" aria-selected="false" data-value="Technical Support">Technical Support</li>
+                <li class="select__option" role="option" id="ct-reason-opt-3" aria-selected="false" data-value="Sales &amp; Pricing">Sales &amp; Pricing</li>
+                <li class="select__option" role="option" id="ct-reason-opt-4" aria-selected="false" data-value="Business Partnership">Business Partnership</li>
+              </ul>
+            </div>
+            <p class="field__error" id="ct-reason-error" hidden></p>
+          </div>
+          <div class="field" data-field>
+            <div class="field__label-row"><label class="field__label" for="ct-phone">Phone number<span class="field__req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label></div>
+            <div class="field__wrap"><input class="field__box" id="ct-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="05XXXXXXXX" required data-required="Please complete this required field." aria-describedby="ct-phone-error"></div>
+            <p class="field__error" id="ct-phone-error" hidden></p>
+          </div>
+          <div class="field" data-field>
+            <div class="field__label-row"><label class="field__label" for="ct-message">Message</label></div>
+            <div class="field__wrap"><textarea class="field__box field__box--area" id="ct-message" name="message" rows="4" placeholder="Write your message here..."></textarea></div>
+          </div>
+        </div>
+        <button class="btn btn--primary ct-form__send" type="submit">Send</button>
+        <p class="ct-form__status" role="status" aria-live="polite" data-form-status></p>
+      </form>
+    </section>
+
+    <!-- ============================== Contact & Location ============================== -->
+    <section class="section ct-location" aria-labelledby="loc-title">
+      <h2 class="ct-h2 ct-location__title" id="loc-title" data-rise>Contact &amp; Location</h2>
+      <div class="ct-location__body">
+        <ul class="contact-info">
+            <li class="contact-info__row" data-rise>
+              <span class="contact-info__icon"><img src="assets/contact/phone.svg" alt="" width="24" height="24"></span>
+              <span class="contact-info__text"><span class="contact-info__label">Phone</span><span class="contact-info__value"><a href="tel:+966112307873">+966 11 230 7873</a></span></span>
+            </li>
+            <li class="contact-info__row" data-rise>
+              <span class="contact-info__icon"><img src="assets/contact/email.svg" alt="" width="24" height="24"></span>
+              <span class="contact-info__text"><span class="contact-info__label">E-mail</span><span class="contact-info__value"><a href="mailto:info@expertapps.com.sa">info@expertapps.com.sa</a></span></span>
+            </li>
+            <li class="contact-info__row" data-rise>
+              <span class="contact-info__icon"><img src="assets/contact/address.svg" alt="" width="24" height="24"></span>
+              <span class="contact-info__text"><span class="contact-info__label">Address</span><span class="contact-info__value"><a href="https://www.google.com/maps/place/%D8%AF%D9%84%D9%85%D8%A7%D8%B1+%D8%B3%D9%86%D8%AA%D8%B1/@24.7515477,46.6735553,17z/data=!3m1!4b1!4m6!3m5!1s0x3e2efd97a46bb007:0xaa31406a71ab270c!8m2!3d24.7515477!4d46.6735553!16s%2Fg%2F11rclf210b" target="_blank" rel="noopener">Office No. (26), First Floor, Delmar Center Building<span class="visually-hidden"> (opens Google Maps in a new tab)</span></a></span></span>
+            </li>
+            <li class="contact-info__row" data-rise>
+              <span class="contact-info__icon"><img src="assets/contact/time.svg" alt="" width="24" height="24"></span>
+              <span class="contact-info__text"><span class="contact-info__label">Open Hours</span><span class="contact-info__value">Sunday – Thursday 8:00 AM – 6:00 PM</span></span>
+            </li>
+        </ul>
+        <a class="ct-location__map" href="https://www.google.com/maps/place/%D8%AF%D9%84%D9%85%D8%A7%D8%B1+%D8%B3%D9%86%D8%AA%D8%B1/@24.7515477,46.6735553,17z/data=!3m1!4b1!4m6!3m5!1s0x3e2efd97a46bb007:0xaa31406a71ab270c!8m2!3d24.7515477!4d46.6735553!16s%2Fg%2F11rclf210b" target="_blank" rel="noopener" data-rise><img src="assets/contact/map.png" alt="Map showing the ExpertApps office at Delmar Center Building" width="860" height="707" loading="lazy" decoding="async"><span class="visually-hidden"> (opens Google Maps in a new tab)</span></a>
+      </div>
+    </section>
+
+    <!-- ============================== Clients ============================== -->
+    <section class="section clients" aria-labelledby="clients-title">
+      <h2 class="clients__title" id="clients-title">Trusted by Industry Leaders Worldwide</h2>
+      <div class="clients__viewport">
+        <ul class="clients__track" data-marquee>
+          <li class="logo logo--crop" style="--w:103px;--h:74px;--ih:138.16%;--it:-19.08%"><img src="assets/clients/iaf.png" alt="IAF"></li>
+          <li class="logo" style="--w:103px;--h:77px"><img src="assets/clients/amjad.png" alt="Amjad Watan"></li>
+          <li class="logo" style="--w:152px;--h:51px"><img src="assets/clients/tabseer.png" alt="Tabseer"></li>
+          <li class="logo" style="--w:81px;--h:64px"><img src="assets/clients/unido.png" alt="UNIDO"></li>
+          <li class="logo" style="--w:99px;--h:74px"><img src="assets/clients/osa.png" alt="SDAIA"></li>
+          <li class="logo" style="--w:94px;--h:88px"><img src="assets/clients/client-4.png" alt="Ministry of Health"></li>
+          <li class="logo" style="--w:99px;--h:74px"><img src="assets/clients/alharamain.png" alt="Alharamain"></li>
+          <li class="logo logo--crop" style="--w:103px;--h:79px;--ih:130.38%;--it:-15.19%"><img src="assets/clients/aci.png" alt="Global ACI"></li>
+          <li class="logo logo--crop" style="--w:103px;--h:91px;--ih:113.19%;--it:-6.59%"><img src="assets/clients/gcc.png" alt="GCC Accreditation Center"></li>
+          <li class="logo" style="--w:116px;--h:42px"><img src="assets/clients/logo-img.png" alt="Client logo"></li>
+          <li class="logo" style="--w:150px;--h:36px"><img src="assets/clients/image-123.png" alt="Client logo"></li>
+          <li class="logo" style="--w:160px;--h:31px"><img src="assets/clients/oncomeet.png" alt="OncoMeet"></li>
+          <li class="logo" style="--w:150px;--h:33px"><img src="assets/clients/ebssar.png" alt="Ebssar"></li>
+          <li class="logo" style="--w:105px;--h:42px"><img src="assets/clients/image-1.png" alt="Client logo"></li>
+          <li class="logo" style="--w:103px;--h:77px"><img src="assets/clients/eiacl.png" alt="EIACL"></li>
+          <li class="logo" style="--w:77px;--h:66px"><img src="assets/clients/image-141.png" alt="Client logo"></li>
+          <li class="logo" style="--w:120px;--h:57px"><img src="assets/clients/image-142.png" alt="Client logo"></li>
+          <li class="logo" style="--w:130px;--h:87px"><img src="assets/clients/image-146.png" alt="Client logo"></li>
+          <li class="logo" style="--w:100px;--h:100px"><img src="assets/clients/image-147.png" alt="Client logo"></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== Footer (shared component, Figma Footer / Dark) ============================== -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__main">
+        <div class="site-footer__brand">
+          <img class="site-footer__logo" src="assets/footer/logo-footer-dark.webp" alt="ExpertApps" width="184" height="69" loading="lazy">
+          <p>Engineering advanced technology ecosystems, Artificial Intelligence infrastructures, and reliable custom software platforms for the Kingdom of Saudi Arabia.</p>
+          <ul class="socials">
+            <li><a href="https://sa.linkedin.com/company/expertappscom" target="_blank" rel="noopener noreferrer" aria-label="ExpertApps on LinkedIn (opens in a new tab)"><img src="assets/footer/social-dark-1.svg" alt="" width="28" height="28"></a></li>
+            <li><a href="https://x.com/expertappscom" target="_blank" rel="noopener noreferrer" aria-label="ExpertApps on X (opens in a new tab)"><img src="assets/footer/social-dark-2.svg" alt="" width="28" height="28"></a></li>
+            <li><a href="https://www.facebook.com/ExpertAppscom/" target="_blank" rel="noopener noreferrer" aria-label="ExpertApps on Facebook (opens in a new tab)"><img src="assets/footer/social-dark-3.svg" alt="" width="28" height="28"></a></li>
+            <li><a href="https://www.instagram.com/expertapps" target="_blank" rel="noopener noreferrer" aria-label="ExpertApps on Instagram (opens in a new tab)"><img src="assets/footer/social-dark-4.svg" alt="" width="28" height="28"></a></li>
+          </ul>
+        </div>
+        <div class="site-footer__cols">
+          <nav class="footer-col" aria-label="Company">
+            <h2 class="footer-col__title">Company</h2>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="contact.html" class="is-active" aria-current="page">Contact Us</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col" aria-label="Our Products">
+            <h2 class="footer-col__title">Our Products</h2>
+            <ul>
+              <li><a href="auctionex.html">AuctionEx</a></li>
+              <li><a href="bontech.html">BonTech</a></li>
+              <li><a href="ebssar.html">Ebssar</a></li>
+              <li><a href="histoapp.html">Histo App</a></li>
+              <li><a href="oncomeet.html">OncoMeet</a></li>
+              <li><a href="voxera.html">Voxera</a></li>
+            </ul>
+          </nav>
+          <div class="footer-col footer-col--wide">
+            <h2 class="footer-col__title">Headquarters</h2>
+            <address>
+              <p>King Fahd Road, Olaya District, Riyadh, Kingdom of Saudi Arabia</p>
+              <p><a href="mailto:info@expertapps.com.sa">info@expertapps.com.sa</a></p>
+              <p><a href="tel:+966112307873">+966 11 230 7873</a></p>
+            </address>
+          </div>
+        </div>
+      </div>
+      <hr class="site-footer__line">
+      <p class="site-footer__copy">© 2026 ExpertApps. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/vendor/lenis.min.js" defer></script>
+  <script src="motion.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>

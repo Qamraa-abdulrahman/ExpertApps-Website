@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ebssar — Pathology education, made interactive | ExpertApps</title>
+  <meta name="description" content="An educational platform designed to bring real pathology cases, digital slides, and interactive learning into one connected experience.">
+  <link rel="icon" href="assets/hero/brand-symbol.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=DM+Sans:opsz,wght@9..40,500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="motion.css">
+  <script>(function(d){d.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('motion-pending');setTimeout(function(){d.classList.remove('motion-pending')},2500)}})(document.documentElement)</script>
+</head>
+<body class="page-product page-product--ebssar alt-sections">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================== Header (Figma: Top Navbar / Light) ============================== -->
+  <header class="site-header site-header--light" data-header>
+    <a class="site-header__logo" href="index.html" aria-label="ExpertApps home">
+      <img src="assets/icons/logo-header-dark.png" alt="ExpertApps" width="149" height="44">
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Primary" data-nav>
+      <ul class="site-nav__list">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-dropdown" data-dropdown>
+          <button class="nav-link nav-link--dropdown is-active" type="button" aria-expanded="false" aria-controls="products-menu" data-dropdown-toggle>
+            Our Product
+            <img class="nav-link__chevron" src="assets/icons/chevron-down-dark.svg" alt="" width="15" height="15">
+          </button>
+          <ul class="nav-dropdown__menu" id="products-menu" data-dropdown-menu>
+            <li><a href="bontech.html">BonTech</a></li>
+            <li><a href="histoapp.html">Histo App</a></li>
+            <li><a href="ebssar.html" aria-current="page">Ebssar</a></li>
+            <li><a href="oncomeet.html">OncoMeet</a></li>
+            <li><a href="auctionex.html">AuctionEx</a></li>
+            <li><a href="voxera.html">Voxera</a></li>
+          </ul>
+        </li>
+        <li><a class="nav-link" href="services.html">Services</a></li>
+        <li><a class="nav-link" href="projects.html">Project</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="site-nav__actions site-nav__actions--mobile">
+        <a class="lang-toggle" href="ar/ebssar.html" lang="ar" hreflang="ar" aria-label="العربية">AR</a>
+        <a class="btn btn--primary" href="contact.html">Contact Us <img class="btn__icon" src="assets/icons/arrow-right.svg" alt="" width="10" height="10"></a>
+      </div>
+    </nav>
+
+    <div class="site-header__actions">
+      <a class="lang-toggle" href="ar/ebssar.html" lang="ar" hreflang="ar" aria-label="العربية">AR</a>
+        <a class="btn btn--primary" href="contact.html">Contact Us <img class="btn__icon" src="assets/icons/arrow-right.svg" alt="" width="10" height="10"></a>
+    </div>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu" data-menu-toggle>
+      <span class="menu-toggle__bar"></span>
+      <span class="menu-toggle__bar"></span>
+      <span class="menu-toggle__bar"></span>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- ============================== Hero ============================== -->
+    <section class="pd-hero" aria-labelledby="pd-title">
+      <div class="pd-hero__text">
+        <img src="assets/products/ebssar/logo.webp" alt="Ebssar logo" width="344" height="126" class="pd-hero__logo">
+        <div class="pd-hero__heads">
+          <h1 class="pd-hero__title" id="pd-title">Pathology education, made interactive</h1>
+          <p class="pd-hero__lead">An educational platform designed to bring real pathology cases, digital slides, and interactive learning into one connected experience.</p>
+        </div>
+        <a class="btn pd-hero__btn" href="https://ebssar.com/home" target="_blank" rel="noopener">Visit Ebssar<img src="assets/products/shared/arrow-up-right.svg" alt="" width="12" height="12"><span class="visually-hidden"> (opens in a new tab)</span></a>
+      </div>
+      <div class="pd-hero__media" style="--w:789;--h:407"><button class="lb-trigger" type="button" aria-haspopup="dialog" aria-label="Enlarge image: Ebssar on desktop and mobile screens" data-lightbox data-full="assets/products/ebssar/full/hero.webp"><img src="assets/products/ebssar/hero.webp" alt="Ebssar on desktop and mobile screens" width="1578" height="888" fetchpriority="high"></button></div>
+    </section>
+
+    <!-- ============================== Project Overview ============================== -->
+    <section class="section pd-overview" aria-labelledby="overview-title">
+      <div class="pd-overview__band">
+        <div class="pd-overview__text" data-rise>
+          <p class="eyebrow">Project Overview</p>
+          <h2 class="pd-h3" id="overview-title">A digital learning environment built for pathology education</h2>
+          <p class="pd-body-l">Ebssar helps educators and institutions deliver pathology training through interactive courses, real digital slides, assessments, and practical learning experiences.</p>
+        </div>
+        <dl class="info-card" aria-label="Project quick info" data-rise>
+            <div class="info-card__row"><dt>Owner</dt><dd>ExpertApps</dd></div>
+            <div class="info-card__row"><dt>Platforms</dt><dd>Web Platform</dd></div>
+            <div class="info-card__row"><dt>Sector</dt><dd>Healthcare · Education</dd></div>
+            <div class="info-card__row"><dt>Services</dt><dd class="info-card__brand">Healthcare Technology Solutions · Custom Software Engineering</dd></div>
+            <div class="info-card__row"><dt>Deliverables</dt><dd>Pathology Education Platform, Virtual Microscopy, Course &amp; Assessment Management, Digital Slide Learning</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============================== The Challenge ============================== -->
+    <section class="section pd-challenge" aria-labelledby="challenge-title">
+      <div class="pd-challenge__inner" data-rise>
+        <p class="eyebrow">The Challenge</p>
+        <h2 class="pd-h3" id="challenge-title">Pathology education needs access to more real cases</h2>
+        <p class="pd-body-l">Traditional pathology training often depends on a limited number of physical slides and real patient cases, reducing students’ exposure to different pathological conditions.</p>
+      </div>
+    </section>
+
+    <!-- ============================== What We Delivered ============================== -->
+    <section class="section pd-delivered" aria-labelledby="delivered-title">
+      <div class="pd-delivered__inner">
+        <div class="pd-delivered__head" data-rise>
+          <p class="eyebrow">What We Delivered</p>
+          <h2 class="pd-h3" id="delivered-title">A more practical way to learn pathology</h2>
+        </div>
+        <ol class="steps">
+            <li class="steps__item" data-rise>
+              <span class="steps__num" aria-hidden="true">01</span>
+              <div class="steps__text"><h3 class="steps__title">Digital Pathology Learning</h3><p class="steps__desc">Access and explore real pathology slides in an interactive digital environment.</p></div>
+            </li>
+            <li class="steps__item" data-rise>
+              <span class="steps__num" aria-hidden="true">02</span>
+              <div class="steps__text"><h3 class="steps__title">Interactive Courses &amp; Assessment</h3><p class="steps__desc">Combine pathology slides with educational content, quizzes, assessments, and learning materials.</p></div>
+            </li>
+            <li class="steps__item" data-rise>
+              <span class="steps__num" aria-hidden="true">03</span>
+              <div class="steps__text"><h3 class="steps__title">Learning Management Experience</h3><p class="steps__desc">Give educators the tools to create courses while helping learners follow their learning and progress.</p></div>
+            </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================== Project Highlights ============================== -->
+    <section class="section pd-highlights" aria-labelledby="highlights-title" data-gallery>
+      <div class="pd-highlights__head">
+        <div data-rise>
+          <p class="eyebrow">Project Highlights</p>
+          <h2 class="pd-h4" id="highlights-title">A specialized medical education platform that empowers the pathology community through structured learning, interactive case discussions, and slide management</h2>
+        </div>
+        <div class="gallery__nav" data-rise>
+          <button class="gallery__btn gallery__btn--prev" type="button" aria-label="Previous image" aria-controls="gallery-ebssar" data-gallery-prev>
+            <img class="gallery__on" src="assets/products/shared/arrow-next.svg" alt="" width="48" height="48"><img class="gallery__off" src="assets/products/shared/arrow-prev-outline.svg" alt="" width="48" height="48">
+          </button>
+          <button class="gallery__btn gallery__btn--next" type="button" aria-label="Next image" aria-controls="gallery-ebssar" data-gallery-next>
+            <img class="gallery__on" src="assets/products/shared/arrow-next.svg" alt="" width="48" height="48"><img class="gallery__off" src="assets/products/shared/arrow-prev-outline.svg" alt="" width="48" height="48">
+          </button>
+        </div>
+      </div>
+      <div class="gallery__viewport" id="gallery-ebssar" role="region" aria-roledescription="carousel" aria-label="Ebssar screens" tabindex="0" data-gallery-track data-rise>
+        <ul class="gallery__track">
+          <li class="gallery__item"><button class="lb-trigger" type="button" aria-haspopup="dialog" aria-label="Enlarge image: Ebssar screen 1 of 7" data-lightbox data-full="assets/products/ebssar/full/gallery-1.webp"><img src="assets/products/ebssar/gallery-1.webp" alt="Ebssar screen 1 of 7" width="528" height="330" loading="lazy" decoding="async"></button></li>
+          <li class="gallery__item"><button class="lb-trigger" type="button" aria-haspopup="dialog" aria-label="Enlarge image: Ebssar screen 2 of 7" data-lightbox data-full="assets/products/ebssar/full/gallery-2.webp"><img src="assets/products/ebssar/gallery-2.webp" alt="Ebssar screen 2 of 7" width="792" height="495" loading="lazy" decoding="async"></button></li>
+          <li class="gallery__item"><button class="lb-trigger" type="button" aria-haspopup="dialog" aria-label="Enlarge image: Ebssar screen 3 of 7" data-lightbox data-full="assets/products/ebssar/full/gallery-3.webp"><img src="assets/products/ebssar/gallery-3.webp" alt="Ebssar screen 3 of 7" width="792" height="495" loading="lazy" decoding="async"></button></li>
+          <li class="gallery__item"><button class="lb-trigger" type="button" aria-haspopup="dialog" aria-label="Enlarge image: Ebssar screen 4 of 7" data-lightbox data-full="assets/products/ebssar/full/gallery-4.webp"><img src="assets/products/ebssar/gallery-4.webp" alt="Ebssar screen 4 of 7" width="792" height="495" loading="lazy" decoding="async"></button></li>
+          <li class="gallery__item"><button class="lb-trigger" type="button" aria-haspopup="dialog" aria-label="Enlarge image: Ebssar screen 5 of 7" data-lightbox data-full="assets/products/ebssar/full/gallery-5.webp"><img src="assets/products/ebssar/gallery-5.webp" alt="Ebssar screen 5 of 7" width="792" height="495" loading="lazy" decoding="async"></button></li>
+          <li class="gallery__item"><button class="lb-trigger" type="button" aria-haspopup="dialog" aria-label="Enlarge image: Ebssar screen 6 of 7" data-lightbox data-full="assets/products/ebssar/full/gallery-6.webp"><img src="assets/products/ebssar/gallery-6.webp" alt="Ebssar screen 6 of 7" width="792" height="495" loading="lazy" decoding="async"></button></li>
+          <li class="gallery__item"><button class="lb-trigger" type="button" aria-haspopup="dialog" aria-label="Enlarge image: Ebssar screen 7 of 7" data-lightbox data-full="assets/products/ebssar/full/gallery-7.webp"><img src="assets/products/ebssar/gallery-7.webp" alt="Ebssar screen 7 of 7" width="792" height="495" loading="lazy" decoding="async"></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================== Accreditation (Ebssar only) ============================== -->
+    <section class="section pd-accreditation" aria-labelledby="acc-title">
+      <div class="pd-accreditation__inner">
+        <div class="pd-accreditation__text" data-rise>
+          <p class="eyebrow">Accreditation</p>
+          <h2 class="pd-h3" id="acc-title">Accredited for digital learning</h2>
+          <p class="pd-accreditation__body">Ebssar is accredited by the National eLearning Center (NeLC) in Saudi Arabia as an Educational Platform Provider under the Short Training Programs classification.</p>
+        </div>
+        <div class="pd-accreditation__media" data-rise><button class="lb-trigger" type="button" aria-haspopup="dialog" aria-label="Enlarge image: Ebssar accreditation certificate from the National eLearning Center (NeLC)" data-lightbox data-full="assets/products/ebssar/full/accreditation.webp"><img src="assets/products/ebssar/accreditation.webp" alt="Ebssar accreditation certificate from the National eLearning Center (NeLC)" width="1104" height="816" loading="lazy" decoding="async"></button></div>
+      </div>
+    </section>
+
+    <!-- ============================== More from ExpertApps ============================== -->
+    <section class="section pd-more" aria-labelledby="more-title">
+      <div class="pd-more__inner">
+        <div class="pd-more__head" data-rise>
+          <p class="eyebrow">More Projects</p>
+          <h2 class="pd-h3" id="more-title">More from ExpertApps</h2>
+        </div>
+        <ul class="more-grid">
+          <li class="more-card" data-rise>
+            <a class="more-card__link" href="oncomeet.html">
+              <span class="more-card__media"><img src="assets/products/cards/oncomeet.webp" alt="" width="716" height="440" loading="lazy" decoding="async"></span>
+              <span class="more-card__body">
+                <span class="more-card__badge">Owned Product</span>
+                <span class="more-card__title">OncoMeet</span>
+                <span class="more-card__text">Oncology Collaboration Platform</span>
+              </span>
+            </a>
+          </li>
+          <li class="more-card" data-rise>
+            <a class="more-card__link" href="histoapp.html">
+              <span class="more-card__media"><img src="assets/products/cards/histoapp.webp" alt="" width="716" height="440" loading="lazy" decoding="async"></span>
+              <span class="more-card__body">
+                <span class="more-card__badge">Owned Product</span>
+                <span class="more-card__title">HistoApp</span>
+                <span class="more-card__text">Digital Pathology Platform</span>
+              </span>
+            </a>
+          </li>
+          <li class="more-card" data-rise>
+            <a class="more-card__link" href="bontech.html">
+              <span class="more-card__media"><img src="assets/products/cards/bontech.webp" alt="" width="716" height="434" loading="lazy" decoding="async"></span>
+              <span class="more-card__body">
+                <span class="more-card__badge">Owned Product</span>
+                <span class="more-card__title">BonTech</span>
+                <span class="more-card__text">Restaurant operations, connected</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================== CTA (shared) ============================== -->
+    <section class="section cta-section" aria-labelledby="cta-title" data-rise>
+      <div class="container">
+        <div class="cta">
+          <div class="cta__lines" aria-hidden="true">
+            <div class="cta__lines-box"><div class="cta__lines-inner"><img src="assets/cta/lines.svg" alt=""></div></div>
+          </div>
+          <div class="cta__content">
+            <div class="cta__text">
+              <h2 class="cta__title" id="cta-title">Let’s Build Your Next Digital Solution</h2>
+              <p class="cta__lead">From software engineering and AI to enterprise solutions, ExpertApps helps turn your business needs into reliable, scalable technology.</p>
+            </div>
+            <a class="btn btn--light" href="contact.html">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== Footer (shared component, Figma Footer / Dark) ============================== -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__main">
+        <div class="site-footer__brand">
+          <img class="site-footer__logo" src="assets/footer/logo-footer-dark.webp" alt="ExpertApps" width="184" height="69" loading="lazy">
+          <p>Engineering advanced technology ecosystems, Artificial Intelligence infrastructures, and reliable custom software platforms for the Kingdom of Saudi Arabia.</p>
+          <ul class="socials">
+            <li><a href="https://sa.linkedin.com/company/expertappscom" target="_blank" rel="noopener noreferrer" aria-label="ExpertApps on LinkedIn (opens in a new tab)"><img src="assets/footer/social-dark-1.svg" alt="" width="28" height="28"></a></li>
+            <li><a href="https://x.com/expertappscom" target="_blank" rel="noopener noreferrer" aria-label="ExpertApps on X (opens in a new tab)"><img src="assets/footer/social-dark-2.svg" alt="" width="28" height="28"></a></li>
+            <li><a href="https://www.facebook.com/ExpertAppscom/" target="_blank" rel="noopener noreferrer" aria-label="ExpertApps on Facebook (opens in a new tab)"><img src="assets/footer/social-dark-3.svg" alt="" width="28" height="28"></a></li>
+            <li><a href="https://www.instagram.com/expertapps" target="_blank" rel="noopener noreferrer" aria-label="ExpertApps on Instagram (opens in a new tab)"><img src="assets/footer/social-dark-4.svg" alt="" width="28" height="28"></a></li>
+          </ul>
+        </div>
+        <div class="site-footer__cols">
+          <nav class="footer-col" aria-label="Company">
+            <h2 class="footer-col__title">Company</h2>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col" aria-label="Our Products">
+            <h2 class="footer-col__title">Our Products</h2>
+            <ul>
+              <li><a href="auctionex.html">AuctionEx</a></li>
+              <li><a href="bontech.html">BonTech</a></li>
+              <li><a href="ebssar.html" class="is-active" aria-current="page">Ebssar</a></li>
+              <li><a href="histoapp.html">Histo App</a></li>
+              <li><a href="oncomeet.html">OncoMeet</a></li>
+              <li><a href="voxera.html">Voxera</a></li>
+            </ul>
+          </nav>
+          <div class="footer-col footer-col--wide">
+            <h2 class="footer-col__title">Headquarters</h2>
+            <address>
+              <p>King Fahd Road, Olaya District, Riyadh, Kingdom of Saudi Arabia</p>
+              <p><a href="mailto:info@expertapps.com.sa">info@expertapps.com.sa</a></p>
+              <p><a href="tel:+966112307873">+966 11 230 7873</a></p>
+            </address>
+          </div>
+        </div>
+      </div>
+      <hr class="site-footer__line">
+      <p class="site-footer__copy">© 2026 ExpertApps. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/vendor/lenis.min.js" defer></script>
+  <script src="motion.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>

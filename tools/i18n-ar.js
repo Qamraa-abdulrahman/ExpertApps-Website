@@ -140,8 +140,8 @@ const AR = {
   'A customizable e-learning platform for education and professional training.':
     'منصة تعليم إلكتروني قابلة للتخصيص لتلبية احتياجات التعليم والتدريب المهني.',
   'BonTech restaurant management system on a point-of-sale terminal': 'نظام بون تك لإدارة المطاعم على جهاز نقاط البيع',
-  'Restaurant management platform. Final product positioning line to be confirmed before publishing.':
-    'منصة لإدارة المطاعم. سيتم اعتماد الوصف النهائي للمنتج قبل النشر.',
+  'A restaurant management platform that simplifies orders, payments, and daily operations.':
+    'منصة لإدارة المطاعم تُسهّل إدارة الطلبات والمدفوعات والعمليات اليومية.',
   'Technology Built for Every Industry': 'تقنية لكل قطاع',
   'ExpertApps delivers technology solutions tailored to the unique needs, challenges, and operations of different industries.':
     'تقدم إكسبرت آب حلولًا تقنية تناسب احتياجات كل قطاع وتحدياته وطبيعة عملياته.',
@@ -497,7 +497,9 @@ const AR = {
   'An Arabic-first cloud contact center for managing customer conversations, calls, campaigns, and service operations.':
     'مركز اتصال سحابي يضع العربية أولًا لإدارة محادثات العملاء والمكالمات والحملات وعمليات الخدمة.',
   'Customer conversations, connected': 'محادثات عملاء مترابطة',
-  'Download the App': 'حمّل التطبيق',
+  'Visit Website': 'زيارة الموقع الإلكتروني',
+  'Get it on Google Play': 'احصل عليه من جوجل بلاي',
+  'Download on the App Store': 'حمّله من آب ستور',
   'Built for modern customer service operations': 'مصممة لعمليات خدمة العملاء الحديثة',
   'Voxera gives service teams and supervisors the tools to manage conversations, customers, calls, tickets, campaigns, and performance across web and mobile.':
     'تمنح فوكسيرا فرق الخدمة والمشرفين أدوات لإدارة المحادثات والعملاء والمكالمات والتذاكر والحملات والأداء عبر الويب والجوال.',

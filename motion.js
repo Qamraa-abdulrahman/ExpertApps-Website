@@ -196,6 +196,7 @@
       tl.add(headingIn($('.pd-hero__title')), 0.15);
       tl.add(fadeUp($('.pd-hero__lead'), 20, 0.7), 0.35);
       tl.add(fadeUp($('.pd-hero__btn'), 16, 0.6), 0.5);
+      if ($('.store-badge')) tl.add(fadeUp($$('.store-badge'), 16, 0.6, 0.09), 0.6);
       if ($('.pd-hero__media')) tl.add(gsap.fromTo('.pd-hero__media', { opacity: 0, scale: 0.96, y: D(32) }, { opacity: 1, scale: 1, y: 0, duration: 1, ease: EASE.expo, clearProps: 'transform,opacity', immediateRender: true }), 0.35);
     }
     const ab = $('.about-hero');

@@ -757,16 +757,15 @@ address { font-style: normal; }
 .project-card:hover .project-card__arrow { transform: translateX(4px); }
 
 .project-card--big { height: 529px; }
-.project-card--big .project-card__img { width: 107.01%; max-width: none; object-fit: fill; object-position: left; }
+.project-card--big .project-card__img { width: 107.01%; right: auto; max-width: none; object-fit: fill; object-position: left; }
 .project-card__cover {
   position: absolute; left: 0; right: 0; bottom: 0; height: 224px;
   border-radius: var(--radius-s); overflow: hidden;
   background: linear-gradient(180deg, rgb(0 0 0 / .06) 0%, rgb(0 0 0 / .8) 100%);
 }
 .project-card__body--big { top: 84px; left: 39px; right: 23px; transform: none; }
-.project-card__body--big .project-card__text { gap: var(--spacing-s); max-width: 282px; }
+.project-card__body--big .project-card__text { max-width: 282px; }
 .project-card__title--inter { font-family: var(--font-inter); line-height: 1.15; letter-spacing: -0.4px; }
-.project-card__desc--inter { font-family: var(--font-inter); line-height: 1.5; letter-spacing: -0.24px; }
 
 .work__more { display: flex; justify-content: center; margin-top: var(--spacing-l); }
 
@@ -1477,6 +1476,12 @@ address { font-style: normal; }
 .pd-hero__btn img { width: 12px; height: 12px; transition: transform .2s var(--ease); }
 .pd-hero__btn:hover { background: var(--background-brand-subtle); }
 .pd-hero__btn:hover img { transform: translate(1px, -1px); }
+/* Hero with app store badges (Figma 364:20107): 24px arrow in a 12px slot, badges 120 × 40 */
+.pd-hero--stores .pd-hero__btn { gap: var(--spacing-xs); }
+.pd-hero--stores .pd-hero__btn img { width: 24px; height: 24px; margin: -6px; }
+.pd-hero__stores { display: flex; justify-content: center; gap: var(--spacing-m); }
+.store-badge { flex: none; display: block; border-radius: 6px; }
+.store-badge img { display: block; width: 120px; height: 40px; }
 .pd-hero__media {
   width: min(calc(var(--w) * 1px), 100% - 2 * var(--spacing-s));
   aspect-ratio: var(--w) / var(--h);
@@ -1657,6 +1662,7 @@ html:not(.js) .tabs__panel + .tabs__panel { margin-top: var(--spacing-2xl); }
 }
 .proj-card__media { aspect-ratio: 358 / 198; overflow: hidden; }
 .proj-card__media img { width: 100%; height: 100%; object-fit: cover; }
+.proj-card__media--empty { background: var(--color-neutral-50); } /* project without an image */
 .proj-card__body { display: flex; flex-direction: column; flex: 1; padding: 32px 23px 23px; }
 .proj-card__title { font-size: var(--type-heading-h6-size); line-height: var(--type-heading-h6-line-height); font-weight: var(--type-heading-h6-weight); color: var(--text-primary); }
 .proj-card__text { margin-top: var(--spacing-s); min-height: 79px; font-size: var(--type-body-m-size); line-height: var(--type-body-m-line-height); color: var(--text-secondary); }
@@ -1878,7 +1884,7 @@ html[lang="ar"] {
   --font-dm: var(--font-sans);
   --font-inter: var(--font-sans);
 }
-html[lang="ar"] :is(.project-card__title--inter, .project-card__desc--inter, .chairman__caption, .svc-hero__lead, .steps__title) { letter-spacing: normal; }
+html[lang="ar"] :is(.project-card__title--inter, .chairman__caption, .svc-hero__lead, .steps__title) { letter-spacing: normal; }
 html[lang="ar"] .chairman__caption { text-transform: none; }
 
 [dir="rtl"] .skip-link { left: auto; right: 16px; }

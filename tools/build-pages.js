@@ -210,6 +210,11 @@ const heroClip = (rel, key) => { const [w, h] = size(rel), dw = HERO_W[key]; ret
 // Project image that opens in the shared lightbox (main.js); the button is the click / keyboard target.
 // data-full = the uncropped, full-resolution export (assets/products/<p>/full/)
 const zoomable = (html, alt, full) => `<button class="lb-trigger" type="button" aria-haspopup="dialog" aria-label="Enlarge image: ${esc(alt)}" data-lightbox data-full="${full}">${html}</button>`;
+// Optional store badges under the hero button (Figma Hero property "show App Store and Google Play"); only for products with `stores`
+const storeBadges = (u, stores) => !stores ? '' : `
+        <div class="pd-hero__stores">
+${stores.map(([k, alt, url]) => `          <a class="store-badge" href="${esc(url)}" target="_blank" rel="noopener"><img src="${u(`assets/products/shared/store-${k}.svg`)}" alt="${esc(alt)}" width="120" height="40"><span class="visually-hidden"> (opens in a new tab)</span></a>`).join('\n')}
+        </div>`;
 const arrowIcon = (u) => `<img class="btn__icon" src="${u('assets/icons/arrow-right.svg')}" alt="" width="10" height="10">`;
 
 /* ======================================================================
@@ -337,7 +342,11 @@ const DATA = {
     name: 'Voxera',
     title: 'Customer conversations, connected',
     lead: 'An Arabic-first cloud contact center for managing customer conversations, calls, campaigns, and service operations.',
-    button: ['Download the App', 'https://play.google.com/store/apps/details?id=sa.com.mosandah.voxera&hl=en'],
+    button: ['Visit Website', 'https://voxera.mosandah.com.sa/'],
+    stores: [
+      ['google-play', 'Get it on Google Play', 'https://play.google.com/store/apps/details?id=sa.com.mosandah.voxera'],
+      ['app-store', 'Download on the App Store', 'https://apps.apple.com/app/id6839089752'],
+    ],
     overviewTitle: 'Built for modern customer service operations',
     overview: 'Voxera gives service teams and supervisors the tools to manage conversations, customers, calls, tickets, campaigns, and performance across web and mobile.',
     info: { owner: 'ExpertApps', platforms: 'Web Platform · Mobile App', sector: 'Customer Service · Contact Center', services: 'Custom Software Engineering · Artificial Intelligence Solutions · Enterprise Systems Integration', deliverables: 'Cloud Contact Center · Unified Inbox · Call Management · WhatsApp Campaigns · AI Assistant · Reporting & Monitoring' },
@@ -397,14 +406,14 @@ function productPage(key) {
     + header(u, key) + `
   <main id="main">
     <!-- ============================== Hero ============================== -->
-    <section class="pd-hero" aria-labelledby="pd-title">
+    <section class="pd-hero${d.stores ? ' pd-hero--stores' : ''}" aria-labelledby="pd-title">
       <div class="pd-hero__text">
         ${img(u, `${dir}/logo.webp`, `${d.name} logo`, ' class="pd-hero__logo"')}
         <div class="pd-hero__heads">
           <h1 class="pd-hero__title" id="pd-title">${esc(d.title)}</h1>
           <p class="pd-hero__lead">${esc(d.lead)}</p>
         </div>
-        <a class="btn pd-hero__btn" href="${esc(d.button[1])}" target="_blank" rel="noopener">${esc(d.button[0])}<img src="assets/products/shared/arrow-up-right.svg" alt="" width="12" height="12"><span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="btn pd-hero__btn" href="${esc(d.button[1])}" target="_blank" rel="noopener">${esc(d.button[0])}<img src="assets/products/shared/arrow-up-right.svg" alt="" width="12" height="12"><span class="visually-hidden"> (opens in a new tab)</span></a>${storeBadges(u, d.stores)}
       </div>
       <div class="pd-hero__media" style="${heroClip(`${dir}/hero.webp`, key)}">${zoomable(img(u, `${dir}/hero.webp`, `${d.name} on desktop and mobile screens`, ' fetchpriority="high"'), `${d.name} on desktop and mobile screens`, `${dir}/full/hero.webp`)}</div>
     </section>
@@ -506,15 +515,17 @@ const PROJECT_CLIENTS = [
   ['pajill-call-center', 'Unified Call Center', 'Centralizing customer communications through one unified call center solution'],
   ['arac', 'Arab Accreditation Cooperation', 'Streamlining accreditation workflows through a centralized digital platform that simplifies coordination, tracking, and daily operations'],
   ['global-aci', 'Global Accreditation', 'Connecting accreditation bodies worldwide through digital collaboration, streamlined processes, and efficient information sharing'],
+  ['raed-launch', 'Ra’ed Digital Launch', 'Creating an interactive digital experience for the launch of Ra’ed'],
   ['elegancia-call-center', 'Elegancia Qatar — Call Center', 'Connecting business communications with integrated call center and IP telephony'],
   ['meeting-room', 'Meeting Room Technology', 'Creating connected meeting spaces with integrated collaboration technology'],
-  ['raed-launch', 'Ra’ed Digital Launch', 'Creating an interactive digital experience for the launch of Ra’ed'],
 ];
+// No artwork yet: Neutral/50 panel instead of an image (Figma "Project_empty/img" 5041:7738)
+const NO_IMAGE = new Set(['elegancia-call-center', 'meeting-room']);
 
 function projectsPage() {
   const u = (p) => p;
   const card = ([k, t, x], link) => `          <li class="proj-card" data-rise>
-            <div class="proj-card__media">${img(u, `assets/projects/${k}.webp`, '', ' loading="lazy" decoding="async"')}</div>
+            ${NO_IMAGE.has(k) ? '<div class="proj-card__media proj-card__media--empty"></div>' : `<div class="proj-card__media">${img(u, `assets/projects/${k}.webp`, '', ' loading="lazy" decoding="async"')}</div>`}
             <div class="proj-card__body">
               <h3 class="proj-card__title">${esc(t)}</h3>
               <p class="proj-card__text">${esc(x)}</p>${link ? `

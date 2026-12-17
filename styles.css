@@ -1964,3 +1964,18 @@ html[lang="ar"] .chairman__caption { text-transform: none; }
 /* Arabic line breaks: balanced headings, no single word left on the last line of a paragraph */
 html[lang="ar"] :is(h1, h2, h3) { text-wrap: balance; }
 html[lang="ar"] :is(p, dd, li) { text-wrap: pretty; }
+
+/* Arabic title spacing: every title sits Spacing/S (16px) above its supporting text. Arabic only; English keeps its own values.
+   Pairs that are already 16px in the shared rules are not repeated (heroes, Services cards, Projects cards, Contact, 404, and
+   .more-card__text = 8px margin + 8px padding). Eyebrow-to-title spacing is not touched. */
+html[lang="ar"] :is(.section-lead, .service-card__text, .mvv__text, .chairman__role, .why__lead, .reason__text, .svc-group__lead, .pd-body-l, .pd-accreditation__body) { margin-top: var(--spacing-s); }
+html[lang="ar"] :is(.project-card__text, .cta__text, .steps__text) { gap: var(--spacing-s); }
+html[lang="ar"] .industries__desc { margin-top: calc(var(--spacing-s) - var(--spacing-m)); } /* the flex column already adds Spacing/M */
+/* Product steps: the minimum height grows by the same 8px, so the distance between steps stays as it was */
+html[lang="ar"] .steps__item:not(:last-child) { min-height: calc(126px + var(--spacing-xs)); }
+@media (max-width: 767px) { html[lang="ar"] .steps__item:not(:last-child) { min-height: calc(112px + var(--spacing-xs)); } }
+/* Name / job title under the signature: two lines in the Arabic build (tools/build-ar.js) */
+html[lang="ar"] .chairman__caption { display: flex; flex-direction: column; gap: var(--spacing-s); }
+@media (min-width: 1160px) {
+  html[lang="ar"] .chairman__card { min-height: calc(520px + 22px); } /* the signature is pinned to the bottom: room for the 16px + 6px added above, so it stays clear of the message */
+}

@@ -113,6 +113,8 @@ function convert(page) {
     out.push(lead + body + trail);
   }
   let html = out.join('');
+  // Signature caption: name and job title as two elements, so the Arabic version can space them (styles.css, "Arabic title spacing")
+  html = html.replace(/(<span class="chairman__caption">)([^<]*)<br>([^<]*)(<\/span>)/, '$1<span>$2</span><span>$3</span>$4');
   // English page link for search engines / the switcher, next to the canonical page
   return html;
 }
